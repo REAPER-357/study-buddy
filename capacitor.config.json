@@ -1,0 +1,8 @@
+{
+  "appId": "com.reaper357.studybuddy",
+  "appName": "Study Buddy",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  }
+}

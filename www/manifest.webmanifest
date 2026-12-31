@@ -1,0 +1,14 @@
+{
+  "name": "STUDY BUDDY",
+  "short_name": "Study Buddy",
+  "description": "Class quizzes with instant grading, deadlines and scores sent to Google Sheets.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#000000",
+  "theme_color": "#0b1020",
+  "icons": [
+    { "src": "icon.png", "sizes": "192x192 512x512", "type": "image/png", "purpose": "any" }
+  ]
+}
